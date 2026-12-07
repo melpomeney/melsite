@@ -1,38 +1,5 @@
 /* ============ SKINS (pick one in the footer) ============ */
 :root,
-html[data-skin="rose"] {
-  --ink: #3a2231;
-  --wine: #5b2e47;
-  --pink: #d98c99;
-  --blush: #f1cdcf;
-  --accent: #b5566e;
-  --soft: #85666f;
-  --paper: #f6e3dc;
-  --card: #fffaf3;
-  --bg: #e6c3c1;
-  --check: rgba(255, 255, 255, .32);
-  --link: #7b3a5c;
-  --bar: #d98c99;
-  --on-bar: #3a2231;
-  --shadow: rgba(58, 34, 49, .25);
-}
-
-html[data-skin="indigo"] {
-  --ink: #25224a;
-  --wine: #3a3770;
-  --pink: #9a93d6;
-  --blush: #d9d5f0;
-  --accent: #5b55b0;
-  --soft: #6a67a0;
-  --paper: #e6e3f6;
-  --card: #f8f7fe;
-  --bg: #b9b4de;
-  --check: rgba(255, 255, 255, .28);
-  --link: #4a3fa0;
-  --bar: #6f68c4;
-  --on-bar: #f8f7fe;
-  --shadow: rgba(37, 34, 74, .3);
-}
 
 html[data-skin="mint"] {
   --ink: #4f361d;
