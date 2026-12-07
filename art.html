@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-skin="rose">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>art — mel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var s=localStorage.getItem('skin');if(s)document.documentElement.dataset.skin=s}catch(e){}</script>
+</head>
+<body data-page="art">
+<a class="skip" href="#main">skip to content</a>
+<div class="site">
+  <div id="top"></div>
+  <main class="wrap" id="main">
+    <h1 class="ptitle">art</h1>
+    <p class="psub">( click a frame to look closer )</p>
+
+    <div class="art-top">
+      <div class="chips" id="filters" role="group" aria-label="filter artwork"></div>
+      <button class="btn" id="luckyBtn" type="button">show me one ✦</button>
+    </div>
+    <div class="grid" id="artGrid"></div>
+    <p class="small center">placeholder art! add yours in config.js (set <code>src</code> to your image path).</p>
+  </main>
+  <div id="bottom"></div>
+</div>
+
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="artwork viewer">
+  <button id="lbClose" type="button" aria-label="close">✕</button>
+  <button id="lbPrev" type="button" aria-label="previous">‹</button>
+  <figure>
+    <div class="frame"><div class="pic" id="lbPic"></div></div>
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button id="lbNext" type="button" aria-label="next">›</button>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
