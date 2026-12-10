@@ -1,7 +1,23 @@
 /* ============ SKINS (pick one in the footer) ============ */
 :root,
+html[data-skin="rose"] {
+  --ink: #351114;
+  --wine: #890b16;
+  --pink: #b94750;
+  --blush: #d9cdb1;
+  --accent: #c45b42;
+  --soft: #746052;
+  --paper: #e9e3d0;
+  --card: #f7f0dc;
+  --bg: #d8d0bb;
+  --check: rgba(137, 11, 22, .09);
+  --link: #5d0710;
+  --bar: #890b16;
+  --on-bar: #e9e3d0;
+  --shadow: rgba(53, 17, 20, .25);
+}
 
-html[data-skin="mint"] {
+/* html[data-skin="mint"] {
   --ink: #4f361d;
   --wine: #5f8f6b;
   --pink: #f0a766;
@@ -16,7 +32,7 @@ html[data-skin="mint"] {
   --bar: #f0a766;
   --on-bar: #4f361d;
   --shadow: rgba(79, 54, 29, .25);
-}
+} */
 
 :root {
   --display: 'UnifrakturCook', 'Old English Text MT', serif;
@@ -121,8 +137,8 @@ code {
   border: 3px solid var(--ink);
   box-shadow: 8px 8px 0 var(--shadow);
   position: relative;
-  border: 36px solid transparent;
-  border-image: url("images/cloverframe.png") 210 / 36px round;
+  border: 30px solid transparent;
+  border-image: url("images/appleframe.png") 210 / 100px round;
 }
 
 .wrap {
