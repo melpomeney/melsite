@@ -1,6 +1,5 @@
-/* ============ SKINS (pick one in the footer) ============ */
-:root,
-html[data-skin="rose"] {
+/* ============ ROSE THEME ============ */
+:root {
   --ink: #351114;
   --wine: #890b16;
   --pink: #b94750;
@@ -16,23 +15,6 @@ html[data-skin="rose"] {
   --on-bar: #e9e3d0;
   --shadow: rgba(53, 17, 20, .25);
 }
-
-/* html[data-skin="mint"] {
-  --ink: #4f361d;
-  --wine: #5f8f6b;
-  --pink: #f0a766;
-  --blush: #fbe3bd;
-  --accent: #d9792f;
-  --soft: #7d7a4f;
-  --paper: #f1f3d8;
-  --card: #fffdea;
-  --bg: #c9e3c2;
-  --check: rgba(255, 255, 255, .34);
-  --link: #35709f;
-  --bar: #f0a766;
-  --on-bar: #4f361d;
-  --shadow: rgba(79, 54, 29, .25);
-} */
 
 :root {
   --display: 'UnifrakturCook', 'Old English Text MT', serif;
@@ -1273,25 +1255,6 @@ details.fold summary {
 
 .foot a {
   color: var(--link);
-}
-
-.skins {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin: 4px 0 8px;
-}
-
-.skins button {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 2px solid var(--ink);
-  padding: 0;
-}
-
-.skins button[aria-pressed="true"] {
-  box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--accent);
 }
 
 #toast {

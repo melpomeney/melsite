@@ -18,7 +18,7 @@ function toast(msg) {
 }
 
 /* =====================================================================
-   SHARED SHELL: sprite, header, footer, skins, pictures
+   SHARED SHELL: sprite, header, footer, pictures
    ===================================================================== */
 document.body.insertAdjacentHTML('afterbegin',
   '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>' +
@@ -54,14 +54,6 @@ $('#bottom').innerHTML =
   `<br>made by ${C.name} · <span id="year"></span> · <a href="#">back to top ↑</a></footer>` +
   '<div class="lace-edge flip"></div><div class="lace-heavy"></div>';
 $('#year').textContent = new Date().getFullYear();
-
-function setSkin(s) {
-  document.documentElement.dataset.skin = s;
-  try { localStorage.setItem('skin', s); } catch { /* ignore */ }
-  $$('.skins button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.skin === s)));
-}
-$$('.skins button').forEach(b => b.addEventListener('click', () => setSkin(b.dataset.skin)));
-setSkin(document.documentElement.dataset.skin || 'rose');
 
 /* ---------- placeholder pictures (inline SVG that follows the skin) ---------- */
 function rng(seed) {
