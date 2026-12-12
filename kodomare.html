@@ -5,62 +5,70 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kodomare — mel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="classy.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="kodomare">
 <a class="skip" href="#main">skip to content</a>
 <div class="site">
   <div id="top"></div>
   <main class="wrap" id="main">
-    <h1 class="ptitle">Kodomare</h1>
-    <p class="psub">( my band )</p>
 
-    <div class="frame tilt-l" style="max-width:520px;margin:26px auto 34px">
-      <div class="pic" data-seed="7" data-label="band photo here ♪" data-img="images/kdmrtemp.jpg"></div>
-            <div class="sticker frame tilt-r">
-        <!-- KDMR logo-->
-        <div class="pic" data-seed="8" data-label="sticker" data-ar="1 / 1" data-img="images/KDMRLG.jpg"></div>
-      </div>
-    </div>
-    
+    <h1 class="ptitle" data-t="Kodomare">Kodomare</h1>
+    <p class="psub">my band</p>
 
-    <section class="box">
-      <h2 class="bar">about the band</h2>
-      <div class="in">
-        <!-- EDIT: describe the band -->
-        <p>i'm the bassist in Kodomare. write a few lines here about what you sound like, how the band started, what you're working on. (placeholder text, edit me in kodomare.html!)</p>
-        <div class="btnrow" id="bandLinks"></div>
+    <section class="band cream">
+      <div class="k-hero">
+        <div class="collage">
+          <div class="blk"></div>
+          <span class="tag t1">the band</span>
+          <div class="frame c-photo"><div class="pic" data-seed="7" data-label="band photo here ♪" data-ar="4 / 3" data-img="images/kdmrtemp.jpg"></div></div>
+          <!-- KDMR logo -->
+          <div class="frame c-logo"><div class="pic" data-seed="8" data-label="sticker" data-ar="1 / 1" data-img="images/KDMRLG.jpg"></div></div>
+          <span class="tag t2">KDMR logo</span>
+        </div>
+        <section class="box">
+          <h2 class="bar">about the band</h2>
+          <div class="in">
+            <!-- EDIT: describe the band -->
+            <p>i'm the bassist in Kodomare. write a few lines here about what you sound like, how the band started, what you're working on. (placeholder text, edit me in kodomare.html!)</p>
+            <div class="btnrow" id="bandLinks"></div>
+          </div>
+        </section>
       </div>
     </section>
 
-    <div class="cols">
-      <section class="box">
-        <h2 class="bar">who's in it</h2>
-        <div class="in">
-          <ul class="members">
-            <li><b>Mel / yian / tudan</b> bass</li>
-            <li><b>Na.e / Kylain</b> guitar</li>
-            <li><b>Doitsu</b> drums</li>
-            <li><b>ire:on</b> vocalist</li>
-          </ul>
-        </div>
-      </section>
-      <section class="box">
-        <h2 class="bar">go see us</h2>
-        <div class="in">
-          <p>catch a show, or hear the records.</p>
-          <div class="btnrow">
-            <a class="btn go" href="shows.html">shows</a>
-            <a class="btn" href="music.html">music</a>
+    <section class="band dark">
+      <div class="cols">
+        <section class="box">
+          <h2 class="bar">who's in it</h2>
+          <div class="in">
+            <ul class="members num">
+              <li><b>Mel / yian / tudan</b> bass</li>
+              <li><b>Na.e / Kylain</b> guitar</li>
+              <li><b>Doitsu</b> drums</li>
+              <li><b>ire:on</b> vocalist</li>
+            </ul>
           </div>
-        </div>
-      </section>
-    </div>
+        </section>
+        <section class="box">
+          <h2 class="bar">go see us</h2>
+          <div class="in">
+            <p>catch a show, or hear the records.</p>
+            <div class="btnrow">
+              <a class="btn go" href="shows.html">shows</a>
+              <a class="btn" href="music.html">music</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
   </main>
   <div id="bottom"></div>
 </div>
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

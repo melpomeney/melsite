@@ -5,27 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>art — mel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="classy.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="art">
 <a class="skip" href="#main">skip to content</a>
 <div class="site">
   <div id="top"></div>
   <main class="wrap" id="main">
-    <h1 class="ptitle">art</h1>
-    <p class="psub">( click a frame to look closer )</p>
 
-    <div class="art-top">
-      <div class="chips" id="filters" role="group" aria-label="filter artwork"></div>
-      <button class="btn" id="luckyBtn" type="button">show me one ✦</button>
-    </div>
-    <div class="grid" id="artGrid"></div>
-    <p class="small center">placeholder art! add yours in config.js (set <code>src</code> to your image path).</p>
+    <h1 class="ptitle" data-t="art">art</h1>
+    <p class="psub">click a frame to look closer</p>
+
+    <section class="band dark">
+      <div class="art-top">
+        <div class="chips" id="filters" role="group" aria-label="filter artwork"></div>
+        <button class="btn" id="luckyBtn" type="button">show me one ✦</button>
+      </div>
+      <div class="grid" id="artGrid"></div>
+      <p class="small center">placeholder art! add yours in config.js (set <code>src</code> to your image path).</p>
+    </section>
+
   </main>
   <div id="bottom"></div>
 </div>
-
 <div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="artwork viewer">
   <button id="lbClose" type="button" aria-label="close">✕</button>
   <button id="lbPrev" type="button" aria-label="previous">‹</button>
@@ -38,5 +41,6 @@
 
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>❤︎ mel ✿</title>
-<meta name="description" content="Mel (Melpomene): bassist and artist. Welcome to my little corner of the internet.">
-<link rel="stylesheet" href="classy.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="index">
 <a class="skip" href="#main">skip to content</a>
@@ -14,66 +14,91 @@
   <div id="top"></div>
   <main class="wrap" id="main">
 
-    <!-- title -->
-    <section class="lockup">
+    <!-- HERO: giant echo title, big art bleeding off the left, three frames on the right -->
+    <section class="hero">
       <p class="kicker">hi!! i'm</p>
-      <h1>Mel</h1>
-      <p class="role">bassist · artist · in the band Kodomare</p>
-    </section>
+      <h1 class="giant" data-t="Mel"><span>Mel</span></h1>
 
-    <!-- layout from canvas.png: big art on the left, three frames on the right -->
-    <section class="stage" aria-label="highlights">
-      <figure class="fig">
-        <!-- your main art. a tall, full-body picture fits best. -->
-        <img src="images/HS9y46JasAA7BMW.jpeg" alt="art of Mel">
-      </figure>
+      <div class="stage" aria-label="highlights">
+        <figure class="fig">
+          <!-- your main art. a tall, full-body picture fits best. -->
+          <img src="images/HS9y46JasAA7BMW.jpeg" alt="art of Mel">
+          <figcaption class="note">bassist · artist · in the band Kodomare</figcaption>
+        </figure>
 
-      <div class="snaps">
-        <!-- the three frames link to pages. put a picture in each with data-img="images/yourfile.jpg" -->
-        <a class="snap n1" href="kodomare.html">
-          <span class="frame"><span class="pic" data-seed="4" data-label="bass" data-ar="1 / 1" data-img=""></span></span>
-          <span class="cap"><b>bass</b><small>in the band Kodomare</small></span>
-        </a>
-        <a class="snap n2" href="art.html">
-          <span class="frame"><span class="pic" data-seed="9" data-label="art" data-ar="1 / 1" data-img=""></span></span>
-          <span class="cap"><b>art</b><small>drawings &amp; cover art</small></span>
-        </a>
-        <a class="snap n3" href="guestbook.html">
-          <span class="frame"><span class="pic" data-seed="13" data-label="say hi" data-ar="1 / 1" data-img=""></span></span>
-          <span class="cap"><b>say hi</b><small>sign my guestbook</small></span>
-        </a>
-      </div>
-
-      <svg class="spk s1" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
-      <svg class="spk s2" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
-      <svg class="spk s3" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
-    </section>
-
-    <p class="greet">hi!! i'm mel. i play bass. <a href="about.html">[ what else? ]</a></p>
-
-    <!-- EDIT: these info lines are yours to change -->
-    <p class="infoline"><span class="c2">❀</span> <span class="c1">mel</span> <span class="c3">(</span> <span class="c4">melpomene</span> <span class="c3">)</span> <span class="c2">❀</span></p>
-    <p class="infoline"><span class="c4">she</span> <span class="c3">/</span> <span class="c2">her</span> <span class="c3">·</span> <span class="c1">bassist</span> <span class="c3">·</span> <span class="c2">artist</span></p>
-    <p class="infoline"><span class="c1">trans woman</span> <span class="c3">✦</span> <span class="c4">in the band</span> <span class="c2">Kodomare</span></p>
-    <p class="infoline c3">" this is my little corner of the internet, come on in "</p>
-
-    <div class="sdiv"></div>
-
-    <div class="cols">
-      <section class="box mini">
-        <h2 class="bar">currently</h2>
-        <div class="in">
-          <dl>
-            <dt>listening to</dt><dd id="nowListening"></dd>
-            <dt>feeling</dt><dd id="nowFeeling"></dd>
-            <dt>playing</dt><dd id="nowPlaying"></dd>
-          </dl>
+        <div class="snaps">
+          <!-- the three frames link to pages. put a picture in each with data-img="images/yourfile.jpg" -->
+          <a class="snap n1" href="kodomare.html">
+            <span class="frame"><span class="pic" data-seed="4" data-label="bass" data-ar="1 / 1" data-img=""></span></span>
+            <span class="cap"><b>bass</b><small>in the band Kodomare</small></span>
+          </a>
+          <a class="snap n2" href="art.html">
+            <span class="frame"><span class="pic" data-seed="9" data-label="art" data-ar="1 / 1" data-img=""></span></span>
+            <span class="cap"><b>art</b><small>drawings &amp; cover art</small></span>
+          </a>
+          <a class="snap n3" href="guestbook.html">
+            <span class="frame"><span class="pic" data-seed="13" data-label="say hi" data-ar="1 / 1" data-img=""></span></span>
+            <span class="cap"><b>say hi</b><small>sign my guestbook</small></span>
+          </a>
         </div>
-      </section>
-      <section class="box">
-        <h2 class="bar">update log</h2>
-        <div class="in"><ul class="log" id="log"></ul></div>
-      </section>
+
+        <svg class="spk s1" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
+        <svg class="spk s2" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
+        <svg class="spk s3" viewBox="0 0 24 24" aria-hidden="true"><use href="#s-sparkle"/></svg>
+      </div>
+      <a class="badge" href="#intro">scroll<br>down ↓</a>
+    </section>
+
+    <!-- scrolling ticker: edit the words -->
+    <div class="marquee" aria-hidden="true"><div>
+      <span>bass ✦ art ✦ kodomare ✦ hi!! ✦ bass ✦ art ✦ kodomare ✦ hi!! ✦ bass ✦ art ✦ kodomare ✦ hi!! ✦ bass ✦ art ✦ kodomare ✦ hi!! ✦ </span>
+    </div></div>
+
+    <section class="band cream" id="intro">
+      <div class="intro">
+        <div>
+          <p class="greet">hi!! i'm mel.<br>i play bass. <a href="about.html">[ what else? ]</a></p>
+          <div class="pills"><span class="pill">she / her</span><span class="pill dk">bassist</span><span class="pill wn">artist</span></div>
+          <!-- EDIT: these info cells are yours to change -->
+          <div class="igrid">
+            <div><small>name</small><b>mel <span class="c3">(</span> <span class="c4">melpomene</span> <span class="c3">)</span></b></div>
+            <div><small>pronouns</small><b><span class="c4">she</span> / <span class="c2">her</span></b></div>
+            <div><small>plays</small><b>bass ✦ art</b></div>
+            <div><small>identity</small><b>trans woman <span class="c3">✦</span> <span class="c2">Kodomare</span></b></div>
+          </div>
+        </div>
+        <div class="quote">
+          <span class="ast" aria-hidden="true">✱</span>
+          <p>" this is my little corner of the internet, come on in "</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark">
+      <div class="cols">
+        <section class="box mini">
+          <h2 class="bar">currently</h2>
+          <div class="in">
+            <dl>
+              <dt>listening to</dt><dd id="nowListening"></dd>
+              <dt>feeling</dt><dd id="nowFeeling"></dd>
+              <dt>playing</dt><dd id="nowPlaying"></dd>
+            </dl>
+          </div>
+        </section>
+        <section class="box">
+          <h2 class="bar">update log</h2>
+          <div class="in"><ul class="log" id="log"></ul></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- angled stat bar -->
+    <div class="statbar">
+      <div><small>role</small><b>bassist</b></div>
+      <div><small>band</small><b>Kodomare</b></div>
+      <div><small>status</small><b>wip ✦</b></div>
+      <p>proceed with cautious optimism. this little site is still growing.</p>
     </div>
 
     <p class="sitely small" id="sitely"><b style="font-weight:400">find me:</b> </p>
@@ -83,5 +108,6 @@
 </div>
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

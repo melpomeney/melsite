@@ -5,39 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>guestbook — mel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="classy.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="guestbook">
 <a class="skip" href="#main">skip to content</a>
 <div class="site">
   <div id="top"></div>
   <main class="wrap" id="main">
-    <h1 class="ptitle">guestbook</h1>
-    <p class="psub">( leave a note! )</p>
 
-    <div class="cols">
-      <section class="box">
-        <h2 class="bar">sign here</h2>
-        <div class="in">
-          <form id="bookForm" class="form">
-            <label>name <input id="bName" maxlength="30" placeholder="anon"></label>
-            <label>message <input id="bMsg" maxlength="140" placeholder="say something kind"></label>
-            <div class="picker" id="picker" role="group" aria-label="pick a sticker"></div>
-            <button type="submit" class="btn go">sign the book</button>
-          </form>
-          <p class="small" style="margin:12px 0 0">note: this demo saves notes only in your own browser. to make a real shared guestbook you'd connect a free service (like a form tool or a neocities guestbook).</p>
-        </div>
-      </section>
-      <section class="box">
-        <h2 class="bar">the book</h2>
-        <div class="in"><ul class="entries" id="entries"></ul></div>
-      </section>
-    </div>
+    <h1 class="ptitle" data-t="guestbook">guestbook</h1>
+    <p class="psub">leave a note!</p>
+
+    <section class="band cream">
+      <div class="cols" style="align-items:stretch">
+        <section class="box">
+          <h2 class="bar">sign here</h2>
+          <div class="in">
+            <form id="bookForm" class="form">
+              <label>name <input id="bName" maxlength="30" placeholder="anon"></label>
+              <label>message <input id="bMsg" maxlength="140" placeholder="say something kind"></label>
+              <div class="picker" id="picker" role="group" aria-label="pick a sticker"></div>
+              <button type="submit" class="btn go">sign the book</button>
+            </form>
+            <p class="small" style="margin:12px 0 0">note: this demo saves notes only in your own browser. to make a real shared guestbook you'd connect a free service (like a form tool or a neocities guestbook).</p>
+          </div>
+        </section>
+        <section class="box chat">
+          <h2 class="bar">the book</h2>
+          <div class="in"><ul class="entries" id="entries"></ul></div>
+        </section>
+      </div>
+    </section>
+
   </main>
   <div id="bottom"></div>
 </div>
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

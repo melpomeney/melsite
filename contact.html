@@ -5,49 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>contact — mel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="classy.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="contact">
 <a class="skip" href="#main">skip to content</a>
 <div class="site">
   <div id="top"></div>
   <main class="wrap" id="main">
-    <h1 class="ptitle">contact</h1>
-    <p class="psub">( write to me! )</p>
 
-    <div class="cols">
-      <section class="box">
-        <h2 class="bar">send a message</h2>
-        <div class="in">
-          <form id="contactForm" class="form">
-            <label>your name <input id="cName" required></label>
-            <label>your email <input id="cEmail" type="email" required></label>
-            <label>about
-              <select id="cReason">
-                <option>a show / booking</option>
-                <option>a commission</option>
-                <option>working together</option>
-                <option>just saying hello</option>
-              </select>
-            </label>
-            <label>message <textarea id="cMsg" rows="5" required></textarea></label>
-            <div class="btnrow" style="margin:0">
-              <button type="submit" class="btn go">send (opens your email app)</button>
-              <button type="button" class="btn" id="copyEmail">copy email</button>
-            </div>
-          </form>
-        </div>
-      </section>
-      <section class="box">
-        <h2 class="bar">or find me here</h2>
-        <div class="in"><ul class="members" id="socials"></ul></div>
-      </section>
-    </div>
+    <h1 class="ptitle" data-t="contact">contact</h1>
+    <p class="psub">write to me!</p>
+
+    <section class="band cream">
+      <div class="split">
+        <section class="box">
+          <h2 class="bar">send a message</h2>
+          <div class="in">
+            <form id="contactForm" class="form">
+              <label>your name <input id="cName" required></label>
+              <label>your email <input id="cEmail" type="email" required></label>
+              <label>about
+                <select id="cReason">
+                  <option>a show / booking</option>
+                  <option>a commission</option>
+                  <option>working together</option>
+                  <option>just saying hello</option>
+                </select>
+              </label>
+              <label>message <textarea id="cMsg" rows="5" required></textarea></label>
+              <div class="btnrow" style="margin:0">
+                <button type="submit" class="btn go">send (opens your email app)</button>
+                <button type="button" class="btn" id="copyEmail">copy email</button>
+              </div>
+            </form>
+          </div>
+        </section>
+        <section class="box">
+          <span class="bigast" aria-hidden="true">✱</span>
+          <h2 class="bar">or find me here</h2>
+          <div class="in"><ul class="members spark-list" id="socials"></ul></div>
+        </section>
+      </div>
+    </section>
+
   </main>
   <div id="bottom"></div>
 </div>
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

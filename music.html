@@ -5,47 +5,54 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>music — mel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="classy.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="classy.css">
 </head>
 <body data-page="music">
 <a class="skip" href="#main">skip to content</a>
 <div class="site">
   <div id="top"></div>
   <main class="wrap" id="main">
-    <h1 class="ptitle">music</h1>
-    <p class="psub">( WIP )</p>
 
-    <section class="box">
-      <h2 class="bar">now spinning</h2>
-      <div class="in">
-        <div class="deck" id="deck">
-          <div class="cd" aria-hidden="true"></div>
-          <div>
-            <p class="np-label">now playing</p>
-            <h2 id="npTitle">nothing yet</h2>
-            <p class="time" id="npTime">0:00</p>
-            <canvas id="viz" width="460" height="56" aria-label="audio waveform"></canvas>
-            <div class="controls">
-              <button id="prev" type="button" aria-label="previous">|◀</button>
-              <button id="play" type="button" aria-label="play or pause">▶</button>
-              <button id="next" type="button" aria-label="next">▶|</button>
-              <label class="vol">vol <input id="vol" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+    <h1 class="ptitle" data-t="music">music</h1>
+    <p class="psub">WIP</p>
+
+    <section class="band dark">
+      <section class="box">
+        <h2 class="bar">now spinning</h2>
+        <div class="in">
+          <div class="deck" id="deck">
+            <div class="cd" aria-hidden="true"></div>
+            <div>
+              <p class="np-label">now playing</p>
+              <h2 id="npTitle">nothing yet</h2>
+              <p class="time" id="npTime">0:00</p>
+              <canvas id="viz" width="460" height="56" aria-label="audio waveform"></canvas>
+              <div class="controls">
+                <button id="prev" type="button" aria-label="previous">|◀</button>
+                <button id="play" type="button" aria-label="play or pause">▶</button>
+                <button id="next" type="button" aria-label="next">▶|</button>
+                <label class="vol">vol <input id="vol" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+              </div>
             </div>
           </div>
+          <ol class="tracks" id="tracks"></ol>
         </div>
-        <ol class="tracks" id="tracks"></ol>
-      </div>
+      </section>
     </section>
 
-    <section class="box">
-      <h2 class="bar">listen elsewhere</h2>
-      <div class="in"><div class="btnrow" id="listen" style="margin:0"></div></div>
+    <section class="band gold">
+      <section class="box">
+        <h2 class="bar">listen elsewhere</h2>
+        <div class="in"><div class="btnrow" id="listen" style="margin:0"></div></div>
+      </section>
     </section>
+
   </main>
   <div id="bottom"></div>
 </div>
 <script src="config.js"></script>
 <script src="script.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

@@ -12,9 +12,9 @@ window.CONFIG = {
   band: {
     name: 'Kodomare',
     links: [
-      { label: 'listen', href: '#' },
-      { label: 'instagram', href: '#' },
-      { label: 'bandcamp', href: '#' },
+      { label: 'listen', href: 'https://www.youtube.com/@KODOMAREBand' },
+      { label: 'facebook', href: '#' },
+      { label: 'tiktok', href: 'https://www.tiktok.com/@kodomareband' },
     ],
   },
 
