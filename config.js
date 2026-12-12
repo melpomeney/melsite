@@ -13,7 +13,7 @@ window.CONFIG = {
     name: 'Kodomare',
     links: [
       { label: 'listen', href: 'https://www.youtube.com/@KODOMAREBand' },
-      { label: 'facebook', href: '#' },
+      { label: 'facebook', href: 'https://www.facebook.com/kodomare' },
       { label: 'tiktok', href: 'https://www.tiktok.com/@kodomareband' },
     ],
   },
