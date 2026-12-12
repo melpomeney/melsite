@@ -1,0 +1,101 @@
+/* =====================================================================
+   classy.css — add this AFTER style.css on every page:
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="classy.css">
+   It (1) swaps the pixel font for a classy serif pair and (2) holds the
+   new home-page layout. Your style.css is left untouched. To undo
+   everything, just remove the classy.css link.
+   ===================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;0,900;1,600;1,800;1,900&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+/* ---------- FONTS ---------- */
+html:root {
+  --display: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif;   /* big bold italic titles */
+  --body: 'Lora', Georgia, 'Times New Roman', serif;                       /* everything else */
+}
+body { font-size: 17px; line-height: 1.65; }
+
+.logo { font-weight: 900; font-style: italic; letter-spacing: -.02em; }
+.ptitle { font-weight: 900; font-style: italic; letter-spacing: -.025em; color: var(--wine); -webkit-text-stroke: 0; paint-order: normal; text-shadow: none; }
+.psub { font-style: italic; letter-spacing: .04em; }
+.bandname { font-weight: 900; font-style: italic; letter-spacing: -.02em; }
+#npTitle { font-weight: 800; font-style: italic; }
+.show .date { font-weight: 800; font-style: italic; }
+.box > .bar { font-weight: 700; font-size: .8rem; letter-spacing: .2em; }
+.nav a { letter-spacing: .03em; }
+.stamp b, .tiles b { font-family: var(--display); }
+.greet { font-family: var(--display); font-style: italic; font-weight: 700; font-size: clamp(1.45rem, 4.6vw, 1.95rem); line-height: 1.25; }
+.infoline { letter-spacing: .01em; }
+
+/* ---------- HOME: title lockup ---------- */
+.lockup { padding: 14px 0 16px; }
+.lockup .kicker { margin: 0; font-weight: 700; font-size: .82rem; letter-spacing: .34em; text-transform: uppercase; color: var(--wine); }
+.lockup h1 {
+  margin: .04em 0 0; font-family: var(--display); font-weight: 900; font-style: italic; color: var(--wine);
+  font-size: clamp(5.4rem, 22vw, 10.5rem); line-height: .84; letter-spacing: -.035em;
+}
+.lockup .role { margin: 12px 0 0; font-size: .82rem; letter-spacing: .24em; text-transform: uppercase; }
+
+/* ---------- HOME: the stage (layout from canvas.png) ----------
+   big art on the left running off the edge, three staggered frames on
+   the right (the middle one runs off the right edge), sparkles between,
+   and a thin rule above and below.
+   --bleed must match the side padding of .wrap in style.css (28px, 16px on phones) */
+.stage {
+  --bleed: 18px;
+  position: relative; display: grid; grid-template-columns: 1.08fr .92fr; gap: 0 clamp(8px, 3vw, 28px);
+  margin: 0 calc(var(--bleed) * -1) 30px; overflow: hidden;
+  border-top: 2px solid var(--wine); border-bottom: 2px solid var(--wine);
+}
+.fig { margin: 0; position: relative; min-height: 380px; }
+.fig img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover;              /* use "contain" to show the whole picture instead of cropping */
+  object-position: 50% 18%;       /* which part stays visible when it's cropped */
+  mix-blend-mode: multiply;       /* a white background melts into the page colour */
+}
+.snaps { position: relative; display: flex; flex-direction: column; gap: clamp(14px, 3.4vw, 30px); padding: clamp(16px, 3vw, 28px) 0; }
+.snap { display: block; text-decoration: none; color: var(--ink); transition: transform .25s; }
+.snap:hover { transform: translateY(-4px) rotate(-.8deg); }
+.snap .frame { padding: 7px; }
+.snap .pic { --ar: 1 / 1; }
+.snap.n1 { align-self: flex-start; width: 72%; }
+.snap.n2 { align-self: flex-end; width: calc(92% + var(--bleed) * .9); margin-right: calc(var(--bleed) * -.9); }
+.snap.n3 { align-self: flex-start; width: 76%; margin-left: 6%; }
+@media (min-width: 701px) {   /* smaller frames on big screens so the hero isn't too tall */
+  .snap.n1 { width: 58%; }
+  .snap.n2 { width: calc(76% + var(--bleed) * .9); }
+  .snap.n3 { width: 62%; margin-left: 8%; }
+}
+.greet a { white-space: nowrap; }
+.cap { display: block; padding: 10px 2px 0; }
+.cap b { display: block; font-family: var(--display); font-style: italic; font-weight: 800; font-size: clamp(1.1rem, 3.6vw, 1.5rem); line-height: 1.05; color: var(--wine); }
+.cap small { display: block; margin-top: 3px; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: var(--soft); }
+
+.spk { position: absolute; z-index: 2; width: clamp(18px, 3.4vw, 30px); height: auto; aspect-ratio: 1; fill: var(--wine); pointer-events: none; animation: spk 3.6s ease-in-out infinite alternate; }
+.spk.s1 { right: 7%; top: 8%; }
+.spk.s2 { left: 47%; top: 38%; animation-delay: -1.2s; }
+.spk.s3 { left: 40%; bottom: 9%; animation-delay: -2.1s; }
+@keyframes spk { to { transform: scale(.7) rotate(25deg); } }
+
+@media (max-width: 700px) {
+  .stage { --bleed: 16px; }
+  .fig { min-height: 300px; }
+}
+
+/* ===== phone fix: the 100px frame image was covering the content ===== */
+@media (max-width: 700px) {
+  .site {
+    border: 14px solid transparent;
+    border-image: url("images/appleframe.png") 210 / 34px round;
+    margin: 0 0 24px;
+    max-width: 100%;
+  }
+  .wrap { padding: 4px 8px 28px; }
+  .stage { --bleed: 8px; }
+  .head { padding: 8px 6px 0; }
+  .nav a { padding: 1px 9px; font-size: .88rem; }
+  .cols { grid-template-columns: 1fr; }
+  .infoline { font-size: 1rem; }
+  .ptitle { font-size: clamp(2.2rem, 11vw, 3.4rem); }
+}
